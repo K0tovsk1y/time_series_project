@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img"><title>Dilated convolution</title><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#0072B2"/></marker></defs><rect width="1280" height="760" fill="white"/>
+<text x="36" y="39" fill="#19364B" font-family="Arial, sans-serif" font-size="30" text-anchor="start" font-weight="600" >Dilated convolution</text>
+<text x="36" y="72" fill="#536778" font-family="Arial, sans-serif" font-size="20" text-anchor="start" font-weight="400" >Same kernel [1, −1, 2] · stride 1 · no padding · bias 0</text>
+<text x="40" y="253" fill="#19364B" font-family="Arial, sans-serif" font-size="28" text-anchor="start" font-weight="600" >d = 1</text>
+<text x="40" y="286" fill="#536778" font-family="Arial, sans-serif" font-size="21" text-anchor="start" font-weight="400" >Span: 3</text>
+<text x="275" y="152" fill="#536778" font-family="Arial, sans-serif" font-size="18" text-anchor="start" font-weight="400" >Time index</text>
+<text x="308" y="177" fill="#536778" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="400" >0</text>
+<rect x="275" y="205" width="66" height="56" rx="3" fill="#E8F3FB" stroke="#0072B2" stroke-width="2.5"/>
+<text x="308" y="242" fill="#19364B" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" font-weight="400" >1</text>
+<text x="308" y="123" fill="#0072B2" font-family="Arial, sans-serif" font-size="23" text-anchor="middle" font-weight="600" >× 1</text>
+<path d="M308 188L308 200" fill="none" stroke="#0072B2" stroke-width="2.5"/>
+<text x="396" y="177" fill="#536778" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="400" >1</text>
+<rect x="363" y="205" width="66" height="56" rx="3" fill="#E8F3FB" stroke="#C76700" stroke-width="2.5"/>
+<text x="396" y="242" fill="#19364B" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" font-weight="400" >2</text>
+<text x="396" y="123" fill="#C76700" font-family="Arial, sans-serif" font-size="23" text-anchor="middle" font-weight="600" >× −1</text>
+<path d="M396 188L396 200" fill="none" stroke="#C76700" stroke-width="2.5"/>
+<text x="484" y="177" fill="#536778" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="400" >2</text>
+<rect x="451" y="205" width="66" height="56" rx="3" fill="#E8F3FB" stroke="#7D58A6" stroke-width="2.5"/>
+<text x="484" y="242" fill="#19364B" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" font-weight="400" >3</text>
+<text x="484" y="123" fill="#7D58A6" font-family="Arial, sans-serif" font-size="23" text-anchor="middle" font-weight="600" >× 2</text>
+<path d="M484 188L484 200" fill="none" stroke="#7D58A6" stroke-width="2.5"/>
+<text x="572" y="177" fill="#536778" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="400" >3</text>
+<rect x="539" y="205" width="66" height="56" rx="3" fill="#FFFFFF" stroke="#8399A8" stroke-width="1.2"/>
+<text x="572" y="242" fill="#19364B" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" font-weight="400" >4</text>
+<text x="660" y="177" fill="#536778" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="400" >4</text>
+<rect x="627" y="205" width="66" height="56" rx="3" fill="#FFFFFF" stroke="#8399A8" stroke-width="1.2"/>
+<text x="660" y="242" fill="#19364B" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" font-weight="400" >5</text>
+<text x="748" y="177" fill="#536778" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="400" >5</text>
+<rect x="715" y="205" width="66" height="56" rx="3" fill="#FFFFFF" stroke="#8399A8" stroke-width="1.2"/>
+<text x="748" y="242" fill="#19364B" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" font-weight="400" >6</text>
+<text x="836" y="177" fill="#536778" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="400" >6</text>
+<rect x="803" y="205" width="66" height="56" rx="3" fill="#FFFFFF" stroke="#8399A8" stroke-width="1.2"/>
+<text x="836" y="242" fill="#19364B" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" font-weight="400" >7</text>
+<text x="924" y="177" fill="#536778" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="400" >7</text>
+<rect x="891" y="205" width="66" height="56" rx="3" fill="#FFFFFF" stroke="#8399A8" stroke-width="1.2"/>
+<text x="924" y="242" fill="#19364B" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" font-weight="400" >8</text>
+<text x="1012" y="177" fill="#536778" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="400" >8</text>
+<rect x="979" y="205" width="66" height="56" rx="3" fill="#FFFFFF" stroke="#8399A8" stroke-width="1.2"/>
+<text x="1012" y="242" fill="#19364B" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" font-weight="400" >9</text>
+<path d="M275 279L517 279" fill="none" stroke="#00856A" stroke-width="2.5"/>
+<path d="M275 273L275 286" fill="none" stroke="#00856A" stroke-width="2"/>
+<path d="M517 273L517 286" fill="none" stroke="#00856A" stroke-width="2"/>
+<text x="275" y="326" fill="#19364B" font-family="Arial, sans-serif" font-size="23" text-anchor="start" font-weight="400" >First output: 1 × 1 − 1 × 2 + 2 × 3 = 5</text>
+<text x="275" y="361" fill="#536778" font-family="Arial, sans-serif" font-size="22" text-anchor="start" font-weight="400" >All outputs: [5, 7, 9, 11, 13, 15, 17]</text>
+<text x="40" y="528" fill="#19364B" font-family="Arial, sans-serif" font-size="28" text-anchor="start" font-weight="600" >d = 2</text>
+<text x="40" y="561" fill="#536778" font-family="Arial, sans-serif" font-size="21" text-anchor="start" font-weight="400" >Span: 5</text>
+<text x="275" y="427" fill="#536778" font-family="Arial, sans-serif" font-size="18" text-anchor="start" font-weight="400" >Time index</text>
+<text x="308" y="452" fill="#536778" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="400" >0</text>
+<rect x="275" y="480" width="66" height="56" rx="3" fill="#E8F3FB" stroke="#0072B2" stroke-width="2.5"/>
+<text x="308" y="517" fill="#19364B" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" font-weight="400" >1</text>
+<text x="308" y="398" fill="#0072B2" font-family="Arial, sans-serif" font-size="23" text-anchor="middle" font-weight="600" >× 1</text>
+<path d="M308 463L308 475" fill="none" stroke="#0072B2" stroke-width="2.5"/>
+<text x="396" y="452" fill="#536778" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="400" >1</text>
+<rect x="363" y="480" width="66" height="56" rx="3" fill="#FFFFFF" stroke="#8399A8" stroke-width="1.2"/>
+<text x="396" y="517" fill="#19364B" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" font-weight="400" >2</text>
+<text x="484" y="452" fill="#536778" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="400" >2</text>
+<rect x="451" y="480" width="66" height="56" rx="3" fill="#E8F3FB" stroke="#C76700" stroke-width="2.5"/>
+<text x="484" y="517" fill="#19364B" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" font-weight="400" >3</text>
+<text x="484" y="398" fill="#C76700" font-family="Arial, sans-serif" font-size="23" text-anchor="middle" font-weight="600" >× −1</text>
+<path d="M484 463L484 475" fill="none" stroke="#C76700" stroke-width="2.5"/>
+<text x="572" y="452" fill="#536778" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="400" >3</text>
+<rect x="539" y="480" width="66" height="56" rx="3" fill="#FFFFFF" stroke="#8399A8" stroke-width="1.2"/>
+<text x="572" y="517" fill="#19364B" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" font-weight="400" >4</text>
+<text x="660" y="452" fill="#536778" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="400" >4</text>
+<rect x="627" y="480" width="66" height="56" rx="3" fill="#E8F3FB" stroke="#7D58A6" stroke-width="2.5"/>
+<text x="660" y="517" fill="#19364B" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" font-weight="400" >5</text>
+<text x="660" y="398" fill="#7D58A6" font-family="Arial, sans-serif" font-size="23" text-anchor="middle" font-weight="600" >× 2</text>
+<path d="M660 463L660 475" fill="none" stroke="#7D58A6" stroke-width="2.5"/>
+<text x="748" y="452" fill="#536778" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="400" >5</text>
+<rect x="715" y="480" width="66" height="56" rx="3" fill="#FFFFFF" stroke="#8399A8" stroke-width="1.2"/>
+<text x="748" y="517" fill="#19364B" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" font-weight="400" >6</text>
+<text x="836" y="452" fill="#536778" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="400" >6</text>
+<rect x="803" y="480" width="66" height="56" rx="3" fill="#FFFFFF" stroke="#8399A8" stroke-width="1.2"/>
+<text x="836" y="517" fill="#19364B" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" font-weight="400" >7</text>
+<text x="924" y="452" fill="#536778" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="400" >7</text>
+<rect x="891" y="480" width="66" height="56" rx="3" fill="#FFFFFF" stroke="#8399A8" stroke-width="1.2"/>
+<text x="924" y="517" fill="#19364B" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" font-weight="400" >8</text>
+<text x="1012" y="452" fill="#536778" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="400" >8</text>
+<rect x="979" y="480" width="66" height="56" rx="3" fill="#FFFFFF" stroke="#8399A8" stroke-width="1.2"/>
+<text x="1012" y="517" fill="#19364B" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" font-weight="400" >9</text>
+<path d="M275 554L693 554" fill="none" stroke="#00856A" stroke-width="2.5"/>
+<path d="M275 548L275 561" fill="none" stroke="#00856A" stroke-width="2"/>
+<path d="M693 548L693 561" fill="none" stroke="#00856A" stroke-width="2"/>
+<text x="275" y="601" fill="#19364B" font-family="Arial, sans-serif" font-size="23" text-anchor="start" font-weight="400" >First output: 1 × 1 − 1 × 3 + 2 × 5 = 8</text>
+<text x="275" y="636" fill="#536778" font-family="Arial, sans-serif" font-size="22" text-anchor="start" font-weight="400" >All outputs: [8, 10, 12, 14, 16]</text>
+<text x="40" y="732" fill="#19364B" font-family="Arial, sans-serif" font-size="23" text-anchor="start" font-weight="400" >Receptive-field span = 1 + (kernel width − 1) × dilation. The three weights stay the same.</text>
+</svg>
